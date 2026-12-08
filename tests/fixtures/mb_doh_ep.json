@@ -1,0 +1,201 @@
+{
+    "cover-art-archive": {
+        "back": false,
+        "artwork": true,
+        "count": 1,
+        "front": true,
+        "darkened": false
+    },
+    "date": "2002-11-08",
+    "status": "Official",
+    "packaging": null,
+    "label-info": [
+        {
+            "catalog-number": "mtk.mp3.093",
+            "label": {
+                "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+                "type": "Original Production",
+                "label-code": null,
+                "disambiguation": "",
+                "name": "Monotonik",
+                "id": "b27a15e5-a52c-4fe7-999a-226b4e10c8ff",
+                "sort-name": "Monotonik"
+            }
+        }
+    ],
+    "asin": null,
+    "quality": "normal",
+    "barcode": null,
+    "packaging-id": null,
+    "media": [
+        {
+            "format": "Digital Media",
+            "tracks": [
+                {
+                    "title": "You My Glimmering Satellite",
+                    "id": "d2e64184-0814-3557-a57f-8573ae0de728",
+                    "artist-credit": [
+                        {
+                            "joinphrase": "",
+                            "name": "Super Science",
+                            "artist": {
+                                "type": "Person",
+                                "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+                                "name": "Super Science",
+                                "id": "cf4c1816-60a1-42b7-b6d0-2157f7b1cbaa",
+                                "country": null,
+                                "sort-name": "Super Science",
+                                "disambiguation": ""
+                            }
+                        }
+                    ],
+                    "number": "1",
+                    "recording": {
+                        "isrcs": [],
+                        "title": "You My Glimmering Satellite",
+                        "first-release-date": "2002-11-08",
+                        "id": "3783e64c-5b49-484b-a050-6941c19225ee",
+                        "artist-credit": [
+                            {
+                                "name": "Super Science",
+                                "joinphrase": "",
+                                "artist": {
+                                    "type": "Person",
+                                    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+                                    "name": "Super Science",
+                                    "id": "cf4c1816-60a1-42b7-b6d0-2157f7b1cbaa",
+                                    "sort-name": "Super Science",
+                                    "country": null,
+                                    "disambiguation": ""
+                                }
+                            }
+                        ],
+                        "disambiguation": "",
+                        "video": false,
+                        "length": 332000
+                    },
+                    "length": 332000,
+                    "position": 1
+                },
+                {
+                    "artist-credit": [
+                        {
+                            "artist": {
+                                "disambiguation": "",
+                                "name": "Super Science",
+                                "id": "cf4c1816-60a1-42b7-b6d0-2157f7b1cbaa",
+                                "country": null,
+                                "sort-name": "Super Science",
+                                "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+                                "type": "Person"
+                            },
+                            "name": "Super Science",
+                            "joinphrase": ""
+                        }
+                    ],
+                    "id": "dcee7263-0030-312b-8c73-38d065ef2dae",
+                    "title": "Samuel Crystal Bloom",
+                    "number": "2",
+                    "position": 2,
+                    "recording": {
+                        "video": false,
+                        "length": 210000,
+                        "disambiguation": "",
+                        "title": "Samuel Crystal Bloom",
+                        "isrcs": [],
+                        "artist-credit": [
+                            {
+                                "artist": {
+                                    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+                                    "type": "Person",
+                                    "disambiguation": "",
+                                    "sort-name": "Super Science",
+                                    "country": null,
+                                    "id": "cf4c1816-60a1-42b7-b6d0-2157f7b1cbaa",
+                                    "name": "Super Science"
+                                },
+                                "name": "Super Science",
+                                "joinphrase": ""
+                            }
+                        ],
+                        "first-release-date": "2002-11-08",
+                        "id": "514c9bae-28dc-4922-a9d4-3e9e9fb7ff51"
+                    },
+                    "length": 210000
+                }
+            ],
+            "position": 1,
+            "discs": [],
+            "track-offset": 0,
+            "format-id": "907a28d9-b3b2-3ef6-89a8-7b18d91d4794",
+            "title": "",
+            "track-count": 2,
+            "id": "1f1fe4d5-9bea-3a21-9835-400012f1632e"
+        }
+    ],
+    "release-group": {
+        "secondary-types": [],
+        "disambiguation": "",
+        "primary-type-id": "6d0c5bf6-7a33-3420-a519-44fc63eedebf",
+        "secondary-type-ids": [],
+        "first-release-date": "2002-11-08",
+        "id": "96f23abf-3ec9-3f5d-87c7-32bbed79a89d",
+        "artist-credit": [
+            {
+                "artist": {
+                    "id": "cf4c1816-60a1-42b7-b6d0-2157f7b1cbaa",
+                    "name": "Super Science",
+                    "country": null,
+                    "sort-name": "Super Science",
+                    "disambiguation": "",
+                    "type": "Person",
+                    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+                },
+                "name": "Super Science",
+                "joinphrase": ""
+            }
+        ],
+        "title": "Doh EP",
+        "primary-type": "EP"
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "disambiguation": "",
+    "release-events": [
+        {
+            "area": {
+                "name": "United States",
+                "id": "489ce91b-6658-3307-9877-795b68554c98",
+                "sort-name": "United States",
+                "disambiguation": "",
+                "type": null,
+                "iso-3166-1-codes": [
+                    "US"
+                ],
+                "type-id": null
+            },
+            "date": "2002-11-08"
+        }
+    ],
+    "id": "8c4249aa-4abf-4d42-9d4e-dd106419cfaa",
+    "text-representation": {
+        "script": "Latn",
+        "language": "eng"
+    },
+    "country": "US",
+    "artist-credit": [
+        {
+            "joinphrase": "",
+            "name": "Super Science",
+            "artist": {
+                "disambiguation": "",
+                "id": "cf4c1816-60a1-42b7-b6d0-2157f7b1cbaa",
+                "name": "Super Science",
+                "sort-name": "Super Science",
+                "country": null,
+                "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+                "type": "Person"
+            }
+        }
+    ],
+    "title": "Doh EP"
+}

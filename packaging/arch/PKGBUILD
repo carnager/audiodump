@@ -1,0 +1,38 @@
+# Maintainer: Rasi <rasi@xssn.at>
+#
+# Rips audio CDs; the daemon runs as a user unit, API on http://127.0.0.1:5040.
+pkgname=audiodump-git
+pkgver=r0.g0000000
+pkgrel=1
+pkgdesc='Rips audio CDs accurately (a port of cyanrip) and answers over an HTTP API'
+arch=(x86_64 aarch64)
+url='https://github.com/carnager/audiodump'
+license=(LGPL-2.1-or-later)
+depends=(ffmpeg libcdio libcdio-paranoia curl jansson libmicrohttpd systemd-libs)
+makedepends=(meson git)
+checkdepends=(python)
+provides=(audiodump)
+conflicts=(audiodump)
+source=("audiodump::git+$url.git")
+sha256sums=(SKIP)
+
+pkgver() {
+  cd audiodump
+  printf 'r%s.g%s' "$(git rev-list --count HEAD)" "$(git rev-parse --short=7 HEAD)"
+}
+
+build() {
+  arch-meson audiodump build
+  meson compile -C build
+}
+
+check() {
+  meson test -C build --print-errorlogs
+}
+
+package() {
+  meson install -C build --destdir "$pkgdir"
+  install -Dm644 audiodump/README.md "$pkgdir/usr/share/doc/$pkgname/README.md"
+  install -Dm644 audiodump/docs/details.md "$pkgdir/usr/share/doc/$pkgname/details.md"
+  install -Dm644 audiodump/LICENSE.md "$pkgdir/usr/share/licenses/$pkgname/LICENSE.md"
+}

@@ -1,0 +1,2 @@
+option('cyanrip', type: 'string', value: '',
+       description: 'A cyanrip binary to compare rips with (tests/compare_cyanrip.py)')

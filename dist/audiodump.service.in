@@ -1,0 +1,15 @@
+[Unit]
+Description=audiodump, rips audio CDs and answers over an HTTP API
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=@bindir@/audiodump serve
+Restart=on-failure
+RestartSec=5
+# A rip stops at the next frame; finishing the files can take a moment
+TimeoutStopSec=60
+
+[Install]
+WantedBy=default.target
