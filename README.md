@@ -48,7 +48,7 @@ Or run the daemon and talk to it:
 
 ```sh
 systemctl --user enable --now audiodump
-T=$(cat ~/.config/audiodump/token)
+T=$(audiodump token)
 curl -H "Authorization: Bearer $T" localhost:5040/api/v1/drives
 curl -H "Authorization: Bearer $T" -d '{"drive": "sr0", "release": "<MBID>"}' \
      localhost:5040/api/v1/rips

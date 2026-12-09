@@ -65,7 +65,7 @@ optional:
 
 Offsets audiodump finds are kept in `~/.config/audiodump/offsets`; one set by
 hand wins. The API token is made on first start, in
-`~/.config/audiodump/token` (mode 0600).
+`~/.config/audiodump/token` (mode 0600); `audiodump token` prints it.
 
 ### Naming
 
@@ -146,7 +146,7 @@ Events on `/events` (`event: <type>`, `data: <json>`):
 A rip from `curl` alone:
 
 ```sh
-T=$(cat ~/.config/audiodump/token); A=http://127.0.0.1:5040/api/v1
+T=$(audiodump token); A=http://127.0.0.1:5040/api/v1
 curl -sH "Authorization: Bearer $T" $A/drives
 curl -sH "Authorization: Bearer $T" "$A/drives/sr0/fit?release=<MBID>"
 curl -sH "Authorization: Bearer $T" -d '{"drive": "sr0", "release": "<MBID>"}' $A/rips

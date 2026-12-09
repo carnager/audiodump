@@ -51,6 +51,7 @@ static void usage(FILE *f)
 "                                     how the release's media fit the disc, as JSON\n"
 "  audiodump offset [--device D]      find the drive's read offset (as cyanrip -f)\n"
 "  audiodump serve [--config FILE]    answer over the HTTP API\n"
+"  audiodump token [--config FILE]    print the API token (made if there is none yet)\n"
 "\n"
 "Rip options:\n"
 "  -d, --device D       the drive, or a disc image (.cue, .bin, .nrg, .toc); default /dev/sr0\n"
@@ -438,6 +439,16 @@ int main(int argc, char **argv)
         ret = cmd_offset(sub_argc, sub_argv, &conf);
     else if (!strcmp(cmd, "serve"))
         ret = ad_daemon_run(&conf);
+    else if (!strcmp(cmd, "token")) {
+        char token[128];
+        if (ad_conf_token(&conf, token, sizeof(token), err, sizeof(err)) < 0) {
+            fprintf(stderr, "No API token: %s\n", err);
+            ret = 1;
+        } else {
+            printf("%s\n", token);
+            ret = 0;
+        }
+    }
     else {
         fprintf(stderr, "Unknown command \"%s\"\n\n", cmd);
         usage(stderr);
